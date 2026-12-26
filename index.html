@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f4a50" />
+    <meta name="description" content="A demo of Nightbell, the chat receptionist, on the website of an invented hotel." />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <title>The Marram, thirteen rooms behind the dunes</title>
+    <link rel="stylesheet" href="/src/site/site.css" />
+  </head>
+  <body>
+    <p class="demo">The Marram is an invented hotel, here to show Nightbell, its chat receptionist. <a href="./desk.html" target="_blank">See the team’s side</a></p>
+    <header>
+      <a class="name" href="#top">The Marram</a>
+      <nav aria-label="Main"><a href="#rooms">Rooms</a><a href="#house">The house</a><a href="#find">Finding us</a></nav>
+      <button type="button" class="check" data-nightbell="See free rooms">Check dates</button>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <picture><source media="(max-width: 700px)" srcset="./photos/hero-tall.webp" /><img src="./photos/hero.webp" alt="Dunes covered in marram grass, with the sea behind them at dusk" width="1700" height="956" fetchpriority="high" /></picture>
+        <div><h1>Thirteen rooms behind the dunes</h1><p>A small hotel on the Northumberland coast. The beach is four minutes from the garden gate.</p><button type="button" data-nightbell="See free rooms">See free rooms</button></div>
+      </section>
+      <section id="rooms">
+        <h2>Six kinds of room</h2>
+        <ul class="rooms">
+<!-- rooms -->
+        <li><img src="./photos/family.webp" alt="A king bed and two singles in a wide room" width="960" height="720" loading="lazy" /><div><h3>Family room</h3><p>Space for four, a table to draw at, and blackout curtains that work.</p><p class="price">From <b>£189</b> a night, sleeps 4</p><button type="button" data-nightbell="Tell me about the Family room">Ask about this room</button></div></li>
+        <li><img src="./photos/blue.webp" alt="A king bed under a plaster ceiling, between two lamps" width="960" height="720" loading="lazy" /><div><h3>The Blue Room</h3><p>The old drawing room, with its first plaster ceiling and a bath under the window.</p><p class="price">From <b>£176</b> a night, sleeps 2</p><button type="button" data-nightbell="Tell me about The Blue Room">Ask about this room</button></div></li>
+        <li><img src="./photos/sea.webp" alt="A writing desk and lamp at a window over the bay" width="960" height="720" loading="lazy" /><div><h3>Sea double</h3><p>A writing desk at the window and the whole bay outside it. Dogs are welcome here too.</p><p class="price">From <b>£158</b> a night, sleeps 2, dogs welcome</p><button type="button" data-nightbell="Tell me about the Sea double">Ask about this room</button></div></li>
+        <li><img src="./photos/twin.webp" alt="Two single beds in a bright room with a balcony" width="960" height="720" loading="lazy" /><div><h3>Twin</h3><p>Two full-size single beds and a balcony that gets the sun until noon.</p><p class="price">From <b>£124</b> a night, sleeps 2</p><button type="button" data-nightbell="Tell me about the Twin">Ask about this room</button></div></li>
+        <li><img src="./photos/garden.webp" alt="A bed with a quilt beside tall curtains" width="960" height="720" loading="lazy" /><div><h3>Garden double</h3><p>Opens straight onto the garden and the path to the beach. The easiest room with a dog.</p><p class="price">From <b>£118</b> a night, sleeps 2, dogs welcome</p><button type="button" data-nightbell="Tell me about the Garden double">Ask about this room</button></div></li>
+        <li><img src="./photos/snug.webp" alt="A bed under a warm reading lamp" width="960" height="720" loading="lazy" /><div><h3>Snug</h3><p>A small double at the top of the house, with a reading lamp and the sound of the sea.</p><p class="price">From <b>£96</b> a night, sleeps 2</p><button type="button" data-nightbell="Tell me about the Snug">Ask about this room</button></div></li><!-- /rooms -->
+        </ul>
+      </section>
+      <section id="house" class="house">
+        <img src="./photos/lounge.webp" alt="Blue velvet chairs around a lit fire, with a small bar beside it" width="1300" height="867" loading="lazy" />
+        <div><h2>The fire is lit from four</h2><p>Come in from the beach, leave your boots by the back door and ask for tea. The bar stays open until the last guest goes up.</p></div>
+        <img src="./photos/tea.webp" alt="A tray of tea and pancakes in front of the fire" width="900" height="1125" loading="lazy" />
+        <img src="./photos/breakfast.webp" alt="Eggs, tomatoes and coffee on a marble table" width="900" height="1125" loading="lazy" />
+        <div><h2>Breakfast comes with the room</h2><p>From 7.30 to 10 am, with vegan and gluten-free plates. Dinner is Wednesday to Sunday, 6 to 9 pm.</p><button type="button" data-nightbell="Do you serve dinner?">Ask about dinner</button></div>
+      </section>
+      <section id="find" class="find">
+        <img src="./photos/rocks.webp" alt="Rock pools at low tide under a wide evening sky" width="1700" height="729" loading="lazy" />
+        <div><h2>Four minutes from the sea</h2><p>Parking is free, behind the house. By train, tell us when you get in and a taxi will be waiting.</p><button type="button" data-nightbell="How do we get there by train?">Coming by train?</button></div>
+      </section>
+    </main>
+    <footer><p>The Marram and everyone in it are invented. Photos are from Unsplash, credited in the project’s README.</p><a href="./desk.html" target="_blank">The team’s desk</a></footer>
+    <!-- The one line that adds the chat. -->
+    <script type="module" vite-ignore src="./nightbell.js"></script>
+  </body>
+</html>

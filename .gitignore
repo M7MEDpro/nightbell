@@ -1,0 +1,9 @@
+node_modules
+dist
+shots
+.env
+.env.local
+footage
+tmp
+supabase/.temp
+*.tsbuildinfo
